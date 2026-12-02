@@ -72,7 +72,23 @@
 
 :root {
   --content-gap: 15px;
+  --heading-scale: 1;
   --radius: 5px;
+}
+
+body:has(article > section > details > .homepage-sections) {
+  article > section > details > summary > header > h1,
+  .homepage-sections > section > details > summary > header > h1 {
+    --heading-scale: 1.25;
+  }
+
+  article > section > details > summary > header > h1 {
+    text-shadow: 1px 1px 0 rgb(255 255 255);
+
+    > a {
+      text-shadow: none;
+    }
+  }
 }
 
 h1,
@@ -237,7 +253,7 @@ a.heading-link {
 }
 
 details h1 {
-  font-size: 13pt;
+  font-size: calc(13pt * var(--heading-scale));
   display: inline;
 }
 
@@ -281,7 +297,7 @@ ul.block {
 }
 
 article>section>details>summary>header>h1 {
-  font-size: 1.5em;
+  font-size: calc(1.5em * var(--heading-scale));
 }
 
 details>summary {

@@ -96,6 +96,10 @@
   text-align: center;
 }
 
+.tikzcd img {
+  mix-blend-mode: multiply;
+}
+
 .qed,
 section:is(
     [data-taxon='Proof'],

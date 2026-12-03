@@ -258,7 +258,6 @@ section:is(
     padding-right: 0;
   }
 
-  /* Keep floated proof headings below notes from preceding sections. */
   #grid-wrapper
     > article
     section:is(
@@ -267,6 +266,7 @@ section:is(
       [data-taxon='Heuristic argument']
     ) {
     clear: right;
+    padding-right: 0;
   }
 
   #grid-wrapper > article .margin-note:not(.link-preview *) {
